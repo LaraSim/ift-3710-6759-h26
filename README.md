@@ -12,6 +12,7 @@ Add your name and GitHub username to the list (or anything else if you do not wa
 * Marie Curie, mariecurie
 * Jane Goodall, janegoodall
 * Rosalind Franklin, rosalindfranklin
+* Maryam Mirzakhani, maryammirzakhani
 
 ## Feature A
 
