@@ -16,11 +16,7 @@ Add your name and GitHub username to the list (or anything else if you do not wa
 
 ## Feature A
 
-This is feature A.
-
-## Feature B
-
-This is feature B.
+This is lara-branch A.
 
 ## Feature C
 
